@@ -1,0 +1,47 @@
+name: Issue
+description: Report a bug or request a feature
+title: "[Issue]: "
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: Type
+      description: What kind of issue is this?
+      options:
+        - Bug
+        - Feature
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: background
+    attributes:
+      label: Background
+      description: What's the situation or problem? Where did it come from? Link any related issues/PRs/discussions.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-outcome
+    attributes:
+      label: Expected outcome
+      description: "The desired end state. For a feature: the new capability. For a bug: the correct behavior that should happen instead."
+    validations:
+      required: true
+
+  - type: textarea
+    id: consequence
+    attributes:
+      label: Consequence
+      description: "Why this matters. For a bug: impact/severity of the broken behavior. For a feature: the cost or risk of not doing it."
+    validations:
+      required: false
+
+  - type: textarea
+    id: suggestions
+    attributes:
+      label: Suggestions (optional)
+      description: Ideas on how to approach it. Leave blank if you're not sure.
+    validations:
+      required: false
